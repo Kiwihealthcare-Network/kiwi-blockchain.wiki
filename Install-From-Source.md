@@ -29,15 +29,16 @@ sh install.sh
 $ cd kiwi
 $ . ./activate
 
-$ sit init
-$ sit plots add -d /path/to/plots
-$ sit start farmer
+$ kiwi init
+$ kiwi plots add -d /path/to/plots
+$ kiwi start farmer
 ...
 ```
 # Install and Run Timelord
+```
 $ cd kiwi
 $ . ./activate
 $ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/kiwihealthcare-network/kiwi-blockchain/main/install_scripts/install-timelord.sh)"
-$ sit start timelord
+$ kiwi start timelord
 ...
 ```
